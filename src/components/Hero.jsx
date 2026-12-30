@@ -45,7 +45,7 @@ export default function Hero({ onOpenRecruiter, onOpenResume, showToast }) {
 
           {/* Exact Supporting Text from Latest Resume */}
           <p className="max-w-xl text-sm sm:text-base leading-relaxed text-[#D4D4D8] font-normal">
-            Computer Engineering student (B.E. graduating 2027, CGPA 8.5) targeting Full Stack Developer roles, with hands-on experience building end-to-end applications using JavaScript, HTML5, CSS3, React, Node.js, Java, and Spring Boot. Delivered 37 REST endpoints and 26 React pages during an internship, containerized with Docker, tested with JUnit 5 and Mockito, and solved 120+ LeetCode problems.
+            Computer Engineering student (B.E. graduating 2027, CGPA 8.5) targeting Full Stack Developer roles, with hands-on experience building end-to-end applications using JavaScript, HTML5, CSS3, React, Node.js, Java, and Spring Boot. Delivered 37 REST endpoints and 26 React pages during an internship, containerized with Docker, tested with JUnit 5 and Mockito, and solved 200+ LeetCode problems.
           </p>
 
           {/* Quick Technical Badges */}
@@ -63,7 +63,7 @@ export default function Hero({ onOpenRecruiter, onOpenResume, showToast }) {
               🐳 Docker / JUnit 5 / k6
             </span>
             <span className="rounded-md border border-[#3B82F6]/40 bg-[#3B82F6]/10 px-2.5 py-1 text-[#3B82F6] font-bold">
-              🧩 120+ LeetCode Solved
+              🧩 200+ LeetCode Solved
             </span>
           </div>
 

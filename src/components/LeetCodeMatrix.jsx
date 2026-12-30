@@ -156,7 +156,7 @@ export default function LeetCodeMatrix() {
     "1790294400": 1, "1790380800": 4, "1790467200": 3, "1790553600": 1, "1790640000": 1, "1790726400": 2, "1790812800": 3
   });
 
-  // Real-time dynamic stats synced live via LeetCode API (fallback aligns with resume: 120+ LeetCode problems)
+  // Real-time dynamic stats synced live via LeetCode API (fallback aligns with resume: 200+ LeetCode problems)
   const [stats, setStats] = useState({
     totalSolved: 204,
     totalSubmissions: 286,
@@ -338,7 +338,7 @@ export default function LeetCodeMatrix() {
               Coding and Problem-Solving
             </h2>
             <p className="text-sm text-[#A1A1AA] mt-1 max-w-2xl">
-              Solved <strong className="text-[#22D3EE] font-mono">120+ LeetCode problems</strong> (per attached resume) with a focus on data structures, algorithms, and computational complexity. Telemetry syncs live with official profiles.
+              Solved <strong className="text-[#22D3EE] font-mono">200+ LeetCode problems</strong> (per attached resume) with a focus on data structures, algorithms, and computational complexity. Telemetry syncs live with official profiles.
             </p>
           </div>
 

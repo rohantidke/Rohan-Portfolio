@@ -150,7 +150,7 @@ export const skillCategories = [
     description: 'Core computer science foundations and domain knowledge listed on the resume.',
     skills: [
       { name: 'Financial Services Knowledge', note: 'Domain Understanding Listed on Resume', priority: false },
-      { name: 'Data Structures & Algorithms', note: '120+ LeetCode Problems Solved', priority: true },
+      { name: 'Data Structures & Algorithms', note: '200+ LeetCode Problems Solved', priority: true },
       { name: 'OOP', note: 'Clean Modular & Layered Design', priority: true },
       { name: 'Computer Networks', note: 'HTTP, REST, Stateless Security & Networking', priority: false }
     ]

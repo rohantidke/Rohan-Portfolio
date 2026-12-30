@@ -39,7 +39,7 @@ export default function RecruiterModal({ isOpen, onClose, showToast }) {
               <li><strong className="text-[#FFFFFF]">Internship Impact (Shorat Innovations):</strong> 37 REST endpoints, 26 React pages, RBAC across 32 endpoints (JWT), 96% query reduction (25 ms → &lt;1 ms), 110% throughput gain with Spring Cache, k6 load-tested (121 req/sec, p95 &lt;633 ms, 0% errors), and 85% JaCoCo test coverage.</li>
               <li><strong className="text-[#FFFFFF]">Credential Validator Platform:</strong> 5 microservices &amp; 7-layer fraud engine (Tesseract OCR, OpenCV, SHA-256, Ethereum Merkle proofs) with 95% accuracy on a 40-doc test suite.</li>
               <li><strong className="text-[#FFFFFF]">Full-Stack RAG Chat Platform:</strong> 3 microservices (Next.js, React, Spring Boot, FastAPI, ChromaDB, FAISS) achieving 83.3% Recall@5, 0.83 MRR, and 76 ms avg retrieval latency.</li>
-              <li><strong className="text-[#FFFFFF]">Problem Solving &amp; Testing:</strong> 120+ LeetCode problems solved, JUnit 5, Mockito, Docker Compose, Agile/Scrum, and AI-assisted development workflows.</li>
+              <li><strong className="text-[#FFFFFF]">Problem Solving &amp; Testing:</strong> 200+ LeetCode problems solved, JUnit 5, Mockito, Docker Compose, Agile/Scrum, and AI-assisted development workflows.</li>
             </ul>
           </div>
 
@@ -49,7 +49,7 @@ export default function RecruiterModal({ isOpen, onClose, showToast }) {
               <p className="text-[10px] text-[#A1A1AA]">Engineering CGPA</p>
             </div>
             <div className="p-2.5 rounded-xl bg-[#171717] border border-[#262626]">
-              <p className="text-[#22D3EE] font-bold text-sm">120+ Solved</p>
+              <p className="text-[#22D3EE] font-bold text-sm">200+ Solved</p>
               <p className="text-[10px] text-[#A1A1AA]">LeetCode Problems</p>
             </div>
           </div>

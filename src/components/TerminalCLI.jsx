@@ -51,7 +51,7 @@ AVAILABLE CLI COMMANDS & SYSTEM DIRECTORIES:
   • exp          - Work experience & Java Full Stack internships
   • edu          - Academic degrees, CGPA (8.5), and college details
   • certs        - AWS Cloud Computing, Java & AI credentials
-  • leetcode     - Problem-solving analytics (120+ solved) & profile
+  • leetcode     - Problem-solving analytics (200+ solved) & profile
   • github       - Live GitHub telemetry, commits & repository stats
   • resume       - Resume document details & download link
   • contact      - Direct email, phone number (+91-8208391705) & socials
@@ -76,7 +76,7 @@ ROHAN TIDKE - FULL STACK DEVELOPER
   applications using JavaScript, HTML5, CSS3, React, Node.js, Java, and Spring Boot.
   Delivered 37 REST endpoints and 26 React pages during an internship, built microservices-
   based platforms, containerized with Docker, tested with JUnit 5 and Mockito, and solved
-  120+ LeetCode problems. Comfortable with Git/GitHub, Linux, unit testing, Agile/Scrum,
+  200+ LeetCode problems. Comfortable with Git/GitHub, Linux, unit testing, Agile/Scrum,
   and AI-assisted development workflows.`
         });
         break;
@@ -213,7 +213,7 @@ LEETCODE PROBLEM SOLVING METRICS
 ==================================================
 • Profile URL: https://leetcode.com/u/rohan6086/
 • Username: @rohan6086
-• Total Problems Solved: 120+ Solved
+• Total Problems Solved: 200+ Solved
 • Key Topics: Algorithms, Data Structures, Arrays, Hash Tables, Dynamic Programming, Strings`
         });
         break;

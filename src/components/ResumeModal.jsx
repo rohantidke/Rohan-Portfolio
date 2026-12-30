@@ -40,7 +40,7 @@ export default function ResumeModal({ isOpen, onClose }) {
 
           <div className="flex items-center gap-2">
             <a 
-              href="/Rohan_Tidke_Resume.pdf?v=20261230" 
+              href="/Rohan_Tidke_Resume.pdf?v=20261230b" 
               target="_blank" 
               rel="noopener noreferrer"
               className="rounded-full border border-[#262626] bg-[#000000] px-4 py-1.5 text-xs text-[#D4D4D8] hover:text-[#FFFFFF] hover:border-[#3F3F46] font-mono transition-colors font-medium cursor-pointer inline-flex items-center gap-1.5"
@@ -63,19 +63,19 @@ export default function ResumeModal({ isOpen, onClose }) {
           /* EXACT ORIGINAL PDF EMBED VIEWER */
           <div className="flex-1 overflow-hidden p-2 sm:p-4 bg-[#000000] flex justify-center items-center">
             <object
-              data="/Rohan_Tidke_Resume.pdf?v=20261230#toolbar=1"
+              data="/Rohan_Tidke_Resume.pdf?v=20261230b#toolbar=1"
               type="application/pdf"
               className="w-full h-[82vh] rounded-xl border border-[#262626] shadow-2xl bg-white"
             >
               <iframe 
-                src="/Rohan_Tidke_Resume.pdf?v=20261230#toolbar=1" 
+                src="/Rohan_Tidke_Resume.pdf?v=20261230b#toolbar=1" 
                 title="Rohan Tidke Resume PDF"
                 className="w-full h-[82vh] rounded-xl border border-[#262626] shadow-2xl bg-white"
               >
                 <div className="p-8 text-center text-[#D4D4D8] space-y-4">
                   <p>Your browser does not support inline PDF viewing.</p>
                   <a 
-                    href="/Rohan_Tidke_Resume.pdf?v=20261230" 
+                    href="/Rohan_Tidke_Resume.pdf?v=20261230b" 
                     target="_blank" 
                     rel="noopener noreferrer" 
                     className="inline-block bg-[#3B82F6] text-[#FFFFFF] font-bold px-4 py-2 rounded-lg hover:bg-[#60A5FA] transition-colors"
@@ -116,7 +116,7 @@ export default function ResumeModal({ isOpen, onClose }) {
                   Summary
                 </h2>
                 <p style={{ color: '#000000' }} className="text-justify text-[11px] leading-relaxed">
-                  Computer Engineering student (B.E. graduating 2027, CGPA 8.5) targeting <strong>Full Stack Developer</strong> roles, with hands-on experience building end-to-end applications using <strong>JavaScript, HTML5, CSS3, React, Node.js, Java, and Spring Boot</strong>. Delivered <strong>37 REST endpoints and 26 React pages</strong> during an internship, built <strong>microservices</strong>-based platforms, containerized with <strong>Docker</strong>, tested with <strong>JUnit 5 and Mockito</strong>, and solved <strong>120+ LeetCode problems</strong>. Comfortable with <strong>Git/GitHub, Linux, unit testing, Agile/Scrum</strong>, and <strong>AI-assisted development</strong> workflows.
+                  Computer Engineering student (B.E. graduating 2027, CGPA 8.5) targeting <strong>Full Stack Developer</strong> roles, with hands-on experience building end-to-end applications using <strong>JavaScript, HTML5, CSS3, React, Node.js, Java, and Spring Boot</strong>. Delivered <strong>37 REST endpoints and 26 React pages</strong> during an internship, built <strong>microservices</strong>-based platforms, containerized with <strong>Docker</strong>, tested with <strong>JUnit 5 and Mockito</strong>, and solved <strong>200+ LeetCode problems</strong>. Comfortable with <strong>Git/GitHub, Linux, unit testing, Agile/Scrum</strong>, and <strong>AI-assisted development</strong> workflows.
                 </p>
               </div>
 

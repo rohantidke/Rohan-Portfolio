@@ -37,7 +37,7 @@ export default function About({ onOpenResume }) {
             </p>
 
             <p>
-              I have solved <strong className="text-[#FFFFFF]">120+ LeetCode problems</strong> and am comfortable with{' '}
+              I have solved <strong className="text-[#FFFFFF]">200+ LeetCode problems</strong> and am comfortable with{' '}
               <strong className="text-[#FFFFFF]">Git/GitHub, Linux, unit testing, Agile/Scrum</strong>, and{' '}
               <strong className="text-[#FFFFFF]">AI-assisted development workflows</strong> (GitHub Copilot, Cursor, Claude Code) while validating AI suggestions against source code.
             </p>
@@ -65,7 +65,7 @@ export default function About({ onOpenResume }) {
                   <span>🧩</span>
                   <span>DSA Foundation</span>
                 </div>
-                <p className="text-xs text-[#A1A1AA]">120+ LeetCode problems solved with strong OOP &amp; CN fundamentals.</p>
+                <p className="text-xs text-[#A1A1AA]">200+ LeetCode problems solved with strong OOP &amp; CN fundamentals.</p>
               </div>
             </div>
 
