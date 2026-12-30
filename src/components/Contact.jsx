@@ -67,7 +67,7 @@ export default function Contact({ showToast }) {
             Have an opportunity or interesting project? Let's connect.
           </h2>
           <p className="text-sm text-[#D4D4D8]">
-            I am available for Java Backend Developer and Software Engineering roles. Feel free to reach out directly via email, LinkedIn, or the message composer below.
+            I am available for Full Stack Developer and Software Engineering roles. Feel free to reach out directly via email, LinkedIn, or the message composer below.
           </p>
         </div>
 

@@ -7,24 +7,24 @@ export default function TechStack() {
 
   // Filter groups
   const filterTabs = [
-    { id: 'all', label: 'All Categories (11)' },
-    { id: 'backend', label: 'Backend & Systems' },
-    { id: 'languages', label: 'Languages' },
-    { id: 'data', label: 'Databases & Storage' },
-    { id: 'cloud', label: 'Cloud & Infrastructure' },
-    { id: 'security', label: 'Security & Verification' },
-    { id: 'ai', label: 'AI & Intelligent Systems' },
+    { id: 'all', label: `All Categories (${skillCategories.length})` },
+    { id: 'fullstack', label: 'Full Stack & Web' },
+    { id: 'data', label: 'Languages & DBs' },
+    { id: 'testing', label: 'Testing & Collaboration' },
+    { id: 'cloud', label: 'DevOps & Cloud' },
+    { id: 'ai', label: 'AI & Projects' },
+    { id: 'core', label: 'Domain & Core' },
   ];
 
   // Map category to filter tab
   const matchesFilter = (catId, tabId) => {
     if (tabId === 'all') return true;
-    if (tabId === 'backend') return ['backend-development', 'architecture-concepts'].includes(catId);
-    if (tabId === 'languages') return ['programming-languages', 'dsa-problem-solving'].includes(catId);
-    if (tabId === 'data') return ['databases-storage'].includes(catId);
-    if (tabId === 'cloud') return ['deployment-infrastructure', 'developer-tools'].includes(catId);
-    if (tabId === 'security') return ['security-authentication', 'document-verification'].includes(catId);
-    if (tabId === 'ai') return ['ai-ml-systems'].includes(catId);
+    if (tabId === 'fullstack') return ['core-technologies', 'frontend-frameworks', 'backend-development'].includes(catId);
+    if (tabId === 'data') return ['languages-databases'].includes(catId);
+    if (tabId === 'testing') return ['testing-debugging', 'version-control-collaboration'].includes(catId);
+    if (tabId === 'cloud') return ['devops-cloud'].includes(catId);
+    if (tabId === 'ai') return ['ai-assisted-development', 'projects-applied-tech'].includes(catId);
+    if (tabId === 'core') return ['domain-core-concepts'].includes(catId);
     return true;
   };
 
@@ -68,7 +68,7 @@ export default function TechStack() {
               All Technical Skills (From Latest Resume)
             </h2>
             <p className="text-sm text-[#A1A1AA] max-w-2xl">
-              100% verified against <strong className="text-[#FFFFFF] font-mono">SDE Latest.pdf</strong>. Categorized across 11 disciplines with prioritized backend engineering competencies.
+              100% aligned with the attached <strong className="text-[#FFFFFF] font-mono">Rohan_Tidke_Resume.pdf</strong> across all {skillCategories.length} categories, covering Full Stack, Testing, AI-Assisted Development, DevOps &amp; Cloud, and Core CS.
             </p>
           </div>
 
@@ -77,12 +77,12 @@ export default function TechStack() {
               {totalSkillsCount} Verified Skills
             </span>
             <span className="rounded-full border border-[#262626] bg-[#101010] px-3 py-1 text-[#3B82F6] font-bold">
-              11 Categories
+              {skillCategories.length} Categories
             </span>
           </div>
         </div>
 
-        {/* 1. VISUAL PRIORITY: Core Java Backend & Distributed Systems Showcase */}
+        {/* 1. VISUAL PRIORITY: Core Full Stack & Engineering Showcase */}
         <div className="rounded-2xl border border-[#262626] bg-[#101010] p-6 sm:p-8 shadow-xl space-y-5">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#262626] pb-4">
             <div className="space-y-1">
@@ -93,16 +93,16 @@ export default function TechStack() {
                 </span>
               </div>
               <h3 className="text-lg sm:text-xl font-bold text-[#FFFFFF]">
-                Java Backend & Distributed Systems Architecture
+                Full Stack Engineering, Testing &amp; Distributed Systems
               </h3>
             </div>
             <span className="text-xs font-mono text-[#A1A1AA] bg-[#171717] border border-[#262626] px-3 py-1 rounded-full shrink-0 self-start sm:self-auto">
-              Production & Internship Tested
+              Production &amp; Internship Tested
             </span>
           </div>
 
           <p className="text-xs sm:text-sm text-[#D4D4D8] leading-relaxed">
-            Specialized in architecting high-throughput REST APIs, stateless JWT authorization, and layered services in <strong className="text-[#FFFFFF] font-mono">Java 21 & Spring Boot 3</strong> with relational persistence in <strong className="text-[#FFFFFF] font-mono">MySQL & JPA/Hibernate</strong>.
+            Building end-to-end applications with <strong className="text-[#FFFFFF] font-mono">JavaScript, HTML5, CSS3, React, Next.js, Node.js, Java 21, and Spring Boot 3</strong>—backed by <strong className="text-[#FFFFFF] font-mono">MySQL, PostgreSQL, Docker Compose, JUnit 5, Mockito, and k6 load testing</strong>.
           </p>
 
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4 pt-1">
@@ -152,7 +152,7 @@ export default function TechStack() {
             <div className="relative w-full md:w-72">
               <input
                 type="text"
-                placeholder="Search skills (e.g. Kafka, JWT, Redis)..."
+                placeholder="Search skills (e.g. React, JUnit 5, Docker, k6)..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 className="w-full rounded-full border border-[#262626] bg-[#101010] px-4 py-2 text-xs font-mono text-[#FFFFFF] placeholder-[#A1A1AA] focus:outline-none focus:border-[#3B82F6] transition-colors"
@@ -228,7 +228,7 @@ export default function TechStack() {
 
               {/* Card Footer Badge */}
               <div className="pt-3 border-t border-[#262626] flex items-center justify-between text-[11px] font-mono text-[#A1A1AA]">
-                <span>Verified in SDE Latest.pdf</span>
+                <span>Verified in Rohan_Tidke_Resume.pdf</span>
                 <span className="text-[#22D3EE] font-semibold">✓ Source of Truth</span>
               </div>
             </article>

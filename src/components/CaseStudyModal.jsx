@@ -146,9 +146,9 @@ export default function CaseStudyModal({ isOpen, onClose, type }) {
     },
     complaint: {
       title: 'Full-Stack Complaint Management System',
-      category: 'Enterprise REST Architecture & Layered Domain Design',
-      stack: 'Java 21 · Spring Boot 3 · Spring Security (JWT) · JPA/Hibernate · MySQL · React 19',
-      summary: 'An auditable grievance lifecycle tracking and resolution platform with automated role separation and 37 RESTful endpoints.',
+      category: 'Enterprise REST Architecture, Performance Tuning & Testing',
+      stack: 'Java 21 · Spring Boot 3 · Spring Security (JWT) · JPA/Hibernate · MySQL · PostgreSQL · React 19 · Vite · JUnit 5 · Mockito · JaCoCo · k6 · Docker Compose',
+      summary: 'An auditable grievance lifecycle tracking and resolution platform with 37 REST endpoints, 26 React pages, 85% JaCoCo service-layer coverage, and a 3-container Docker Compose stack.',
       problem: 'Organizations require strict separation between citizens filing complaints, department officers investigating them, and administrators monitoring SLAs, requiring resilient APIs with zero session leakage.',
       architecture: [
         {
@@ -221,8 +221,8 @@ export default function CaseStudyModal({ isOpen, onClose, type }) {
     rag: {
       title: 'Full-Stack RAG Chat Platform',
       category: 'Retrieval-Augmented Generation & Distributed Microservices',
-      stack: 'Spring Boot · FastAPI · Next.js · LangChain · ChromaDB · FAISS',
-      summary: 'A citation-grounded RAG platform for document querying with low latency and zero ungrounded statements.',
+      stack: 'Next.js · React · Spring Boot · FastAPI · LangChain · ChromaDB · FAISS',
+      summary: 'A citation-grounded RAG platform across 3 decoupled microservices achieving 83.3% Recall@5, 0.83 MRR, and 76 ms average retrieval latency.',
       problem: 'Language models frequently generate hallucinated answers when queried on company manuals and private domain documents.',
       architecture: [
         {

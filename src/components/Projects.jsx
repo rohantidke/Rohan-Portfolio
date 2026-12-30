@@ -78,33 +78,36 @@ export default function Projects({ onOpenCaseStudy }) {
       badge: 'ADDITIONAL PROJECT 03',
       badgeColor: 'border-[#262626] text-[#22D3EE] bg-[#171717]',
       title: 'Full-Stack Complaint Management System',
-      tagline: 'Multi-Tenant Grievance Lifecycle Tracking System with Stateless JWT & Layered Architecture',
-      problem: 'Large organizations require robust, auditable grievance tracking systems that enforce strict role separation between citizens, department officers, and executive admins without session bottlenecks.',
-      solution: 'Developed an enterprise-grade backend and web application featuring 37 REST endpoints, 10 Spring Boot controllers, and stateless Spring Security JWT authentication.',
+      tagline: 'Multi-Role Grievance Lifecycle Tracking System with Stateless JWT, Caching, Testing & Docker',
+      problem: 'Large organizations require robust, auditable grievance tracking systems that enforce strict role separation between citizens, department officers, and executive admins without session or database query bottlenecks.',
+      solution: 'Developed an end-to-end full-stack platform with 37 REST endpoints, 10 Spring Boot controllers, and 26 React pages—tuned with composite indexing, Spring Cache, k6 load testing, JaCoCo unit tests, and a 3-container Docker Compose stack.',
       techStack: [
         'Java 21',
         'Spring Boot 3',
         'Spring Security (JWT)',
         'JPA / Hibernate',
-        'MySQL',
+        'MySQL / PostgreSQL',
         'React 19 / Vite',
+        'JUnit 5 / Mockito / JaCoCo',
+        'k6',
+        'Docker Compose',
         'OpenAPI / Swagger'
       ],
       keyFeatures: [
-        '37 Layered REST Endpoints: Architected controller–service–repository pattern for complete grievance lifecycles, comments, and status transitions.',
-        'Stateless RBAC Security: Configured 32 protected endpoints with stateless JWT verification eliminating server-side session overhead.',
-        'Custom JPA Converters: Implemented AttributeConverters to ensure database portability and schema integrity.',
-        'Centralized Exception Handling: Standardized error responses across 6 exception hierarchies using @RestControllerAdvice.',
-        'Comprehensive API Documentation: Documented all data contracts and request schemas with Swagger / OpenAPI 3.'
+        '37 REST Endpoints & 26 React Pages: Layered controller–service–repository architecture supporting 3 user roles across 10 Spring Boot controllers.',
+        'Stateless RBAC Security: Configured 32 protected endpoints with stateless Spring Security and JWT, documented via OpenAPI/Swagger.',
+        'Performance & Load Testing: Cut query time from 25 ms to under 1 ms (96% reduction) on 100k-row tables with composite indexes & Pageable; raised throughput 110% (80 to 168 req/sec) with Spring Cache; k6 load test achieved 121 req/sec, p95 <633 ms, 50 VUs, 0% errors.',
+        'Testing & Reliability: Reached 85% service-layer test coverage (JaCoCo) with JUnit 5 and Mockito; fixed MySQL/PostgreSQL enum mapping via custom JPA AttributeConverters and standardized 6 exception types via @RestControllerAdvice.',
+        'Containerized Deployment: Multi-stage Dockerfiles and reproducible 3-container Docker Compose stack (MySQL, Spring Boot, Nginx/React) deployed to Render, Supabase, and Vercel.'
       ],
-      contribution: 'Built the entire Spring Boot backend, authored 37 REST endpoints, configured Spring Security filters, and developed the database schema and repository queries.',
-      architectureSnippet: 'React 19 Client → Spring Security JWT Filter → 10 Spring Boot Controllers → JPA/Hibernate → MySQL Database',
+      contribution: 'Built the full-stack application, authored 37 REST endpoints and 26 React pages, optimized SQL queries and caching, wrote JUnit 5/Mockito tests, ran k6 load tests, and containerized deployments.',
+      architectureSnippet: 'React 19 (Nginx) → Spring Security JWT + Cache → 10 Spring Boot Controllers → JPA/Hibernate → MySQL / PostgreSQL',
       githubUrl: 'https://github.com/rohantidke',
       liveDemoUrl: null,
       stats: [
-        { label: 'REST Endpoints', value: '37 Implemented' },
-        { label: 'Controllers', value: '10 Spring Boot' },
-        { label: 'Architecture', value: 'Layered RBAC' }
+        { label: 'Query Speedup', value: '96% Faster' },
+        { label: 'JaCoCo Coverage', value: '85%' },
+        { label: 'REST Endpoints', value: '37 + 26 Pages' }
       ]
     },
     {
@@ -114,30 +117,30 @@ export default function Projects({ onOpenCaseStudy }) {
       title: 'Full-Stack RAG Chat Platform',
       tagline: 'Retrieval-Augmented Generation & Distributed AI Semantic Search Platform',
       problem: 'General-purpose LLMs hallucinate when queried on domain-specific private manuals and lack verifiable citations.',
-      solution: 'Architected a distributed microservices platform with page-aware text chunking, vector embeddings in ChromaDB/FAISS, and cross-encoder reranking to ensure citation-grounded generation.',
+      solution: 'Architected a decoupled 3-microservice platform with page-aware chunking, ChromaDB/FAISS vector retrieval, and cross-encoder reranking with SSE-based streaming responses.',
       techStack: [
+        'Next.js',
+        'React',
         'Spring Boot',
         'FastAPI',
-        'Next.js',
         'LangChain',
         'ChromaDB',
-        'FAISS',
-        'Python'
+        'FAISS'
       ],
       keyFeatures: [
+        'Decoupled 3-Microservice Architecture: Next.js frontend, Spring Boot API gateway with JWT security and rate limiting, and FastAPI backend with SSE streaming.',
         'Page-Aware Semantic Chunking: Segmented multi-page PDF documents into overlapping chunks with source citation tracking.',
-        'Vector Similarity Search: High-dimensional embeddings stored in ChromaDB/FAISS with cosine similarity matching.',
-        'Spring Boot Gateway: Handled rate limiting, user authentication, and distributed request routing.',
-        'FastAPI SSE Streaming: Implemented real-time token streaming via Server-Sent Events for minimal perceived user latency.'
+        'Vector Search & Reranking: ChromaDB and FAISS retrieval combined with cross-encoder reranking achieving 83.3% Recall@5 and 0.83 MRR.',
+        'Low-Latency Streaming: Achieved 76 ms average retrieval latency on a golden evaluation set with real-time Server-Sent Events (SSE).'
       ],
-      contribution: 'Architected the Spring Boot gateway service, engineered vector indexing workflows, and integrated citation grounding filters.',
-      architectureSnippet: 'Next.js UI → Spring Boot API Gateway → FastAPI Vector Engine (ChromaDB) → SSE Stream Response',
+      contribution: 'Architected the 3-microservice pipeline including the Spring Boot API gateway, FastAPI RAG service, vector indexing workflows, and cross-encoder reranking.',
+      architectureSnippet: 'Next.js / React UI → Spring Boot API Gateway (JWT & Rate Limit) → FastAPI Engine (ChromaDB/FAISS) → SSE Stream',
       githubUrl: 'https://github.com/rohantidke',
       liveDemoUrl: null,
       stats: [
-        { label: 'Recall@5', value: '83.3%' },
-        { label: 'Average Latency', value: '76 ms' },
-        { label: 'Pipeline', value: '3 Microservices' }
+        { label: 'Recall@5 / MRR', value: '83.3% / 0.83' },
+        { label: 'Avg Retrieval', value: '76 ms' },
+        { label: 'Architecture', value: '3 Microservices' }
       ]
     }
   ];

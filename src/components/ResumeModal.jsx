@@ -40,7 +40,7 @@ export default function ResumeModal({ isOpen, onClose }) {
 
           <div className="flex items-center gap-2">
             <a 
-              href="/Rohan_Tidke_Resume.pdf" 
+              href="/Rohan_Tidke_Resume.pdf?v=20261230" 
               target="_blank" 
               rel="noopener noreferrer"
               className="rounded-full border border-[#262626] bg-[#000000] px-4 py-1.5 text-xs text-[#D4D4D8] hover:text-[#FFFFFF] hover:border-[#3F3F46] font-mono transition-colors font-medium cursor-pointer inline-flex items-center gap-1.5"
@@ -63,19 +63,19 @@ export default function ResumeModal({ isOpen, onClose }) {
           /* EXACT ORIGINAL PDF EMBED VIEWER */
           <div className="flex-1 overflow-hidden p-2 sm:p-4 bg-[#000000] flex justify-center items-center">
             <object
-              data="/Rohan_Tidke_Resume.pdf#toolbar=1"
+              data="/Rohan_Tidke_Resume.pdf?v=20261230#toolbar=1"
               type="application/pdf"
               className="w-full h-[82vh] rounded-xl border border-[#262626] shadow-2xl bg-white"
             >
               <iframe 
-                src="/Rohan_Tidke_Resume.pdf#toolbar=1" 
+                src="/Rohan_Tidke_Resume.pdf?v=20261230#toolbar=1" 
                 title="Rohan Tidke Resume PDF"
                 className="w-full h-[82vh] rounded-xl border border-[#262626] shadow-2xl bg-white"
               >
                 <div className="p-8 text-center text-[#D4D4D8] space-y-4">
                   <p>Your browser does not support inline PDF viewing.</p>
                   <a 
-                    href="/Rohan_Tidke_Resume.pdf" 
+                    href="/Rohan_Tidke_Resume.pdf?v=20261230" 
                     target="_blank" 
                     rel="noopener noreferrer" 
                     className="inline-block bg-[#3B82F6] text-[#FFFFFF] font-bold px-4 py-2 rounded-lg hover:bg-[#60A5FA] transition-colors"
@@ -101,10 +101,10 @@ export default function ResumeModal({ isOpen, onClose }) {
               <div className="text-center space-y-0.5">
                 <h1 style={{ color: '#000000' }} className="text-2xl sm:text-3xl font-bold tracking-tight">Rohan Tidke</h1>
                 <p style={{ color: '#000000' }} className="text-[11px]">
-                  Pune, India &nbsp;|&nbsp; +91-8208391705 &nbsp;|&nbsp; <a href="mailto:rohantidke6086@gmail.com" style={{ color: '#000000' }} className="hover:underline">rohantidke6086@gmail.com</a>
+                  Full Stack Developer &nbsp;|&nbsp; Pune, India &nbsp;|&nbsp; +91-8208391705 &nbsp;|&nbsp; <a href="mailto:rohantidke6086@gmail.com" style={{ color: '#000000' }} className="hover:underline">rohantidke6086@gmail.com</a>
                 </p>
                 <p style={{ color: '#000000' }} className="text-[11px]">
-                  <a href="https://linkedin.com/in/rohan-tidke-31510a26b" target="_blank" rel="noopener noreferrer" style={{ color: '#000000' }} className="hover:underline">linkedin.com/in/rohan-tidke-31510a26b</a> &nbsp;|&nbsp; <a href="https://github.com/rohantidke" target="_blank" rel="noopener noreferrer" style={{ color: '#000000' }} className="hover:underline">github.com/rohantidke</a> &nbsp;|&nbsp; Portfolio
+                  <a href="https://linkedin.com/in/rohan-tidke-31510a26b" target="_blank" rel="noopener noreferrer" style={{ color: '#000000' }} className="hover:underline">linkedin.com/in/rohan-tidke-31510a26b</a> &nbsp;|&nbsp; <a href="https://github.com/rohantidke" target="_blank" rel="noopener noreferrer" style={{ color: '#000000' }} className="hover:underline">github.com/rohantidke</a> &nbsp;|&nbsp; <a href="#home" onClick={onClose} style={{ color: '#000000' }} className="hover:underline">Portfolio</a>
                 </p>
               </div>
 
@@ -116,7 +116,7 @@ export default function ResumeModal({ isOpen, onClose }) {
                   Summary
                 </h2>
                 <p style={{ color: '#000000' }} className="text-justify text-[11px] leading-relaxed">
-                  Computer Engineering student (B.E. graduating 2027, CGPA 8.5) with hands-on software development experience building backend and full-stack applications using Java, Spring Boot, REST APIs, and microservices. Built 37 REST endpoints during an internship and solved 120+ LeetCode problems, with strong foundations in DSA, OOP, backend development, and problem solving.
+                  Computer Engineering student (B.E. graduating 2027, CGPA 8.5) targeting <strong>Full Stack Developer</strong> roles, with hands-on experience building end-to-end applications using <strong>JavaScript, HTML5, CSS3, React, Node.js, Java, and Spring Boot</strong>. Delivered <strong>37 REST endpoints and 26 React pages</strong> during an internship, built <strong>microservices</strong>-based platforms, containerized with <strong>Docker</strong>, tested with <strong>JUnit 5 and Mockito</strong>, and solved <strong>120+ LeetCode problems</strong>. Comfortable with <strong>Git/GitHub, Linux, unit testing, Agile/Scrum</strong>, and <strong>AI-assisted development</strong> workflows.
                 </p>
               </div>
 
@@ -126,13 +126,15 @@ export default function ResumeModal({ isOpen, onClose }) {
                   Technical Skills
                 </h2>
                 <div style={{ color: '#000000' }} className="space-y-0.5 text-[11px]">
-                  <p><strong>Programming Languages:</strong> Java (Primary), Python, JavaScript, C++, SQL</p>
-                  <p><strong>Backend Development:</strong> Spring Boot 3, Spring MVC, Spring Security (JWT), REST APIs, Microservices</p>
-                  <p><strong>Persistence & Databases:</strong> JPA, Hibernate, MySQL, PostgreSQL, MongoDB, Redis</p>
-                  <p><strong>Messaging & API Documentation:</strong> Apache Kafka, Swagger/OpenAPI</p>
-                  <p><strong>Cloud & DevOps:</strong> AWS (EC2, S3, VPC, IAM), Docker, Kubernetes, Jenkins, CI/CD</p>
-                  <p><strong>Build & Development Tools:</strong> Maven, Gradle, Git, IntelliJ IDEA, Visual Studio Code</p>
-                  <p><strong>Core Concepts:</strong> Data Structures & Algorithms, Object-Oriented Programming (OOP) , Computer Network (CN)</p>
+                  <p><strong>Core Technologies:</strong> JavaScript, HTML5, CSS3</p>
+                  <p><strong>Frontend Frameworks:</strong> Angular, React, Next.js, TypeScript, Vite</p>
+                  <p><strong>Backend Development:</strong> Java (Primary), Spring Boot 3, Spring MVC, Spring Security (JWT), REST APIs, Microservices, FastAPI, Node.js, Express.js</p>
+                  <p><strong>Languages &amp; Databases:</strong> Python, C++, SQL, MySQL, PostgreSQL, MongoDB, Redis, JPA/Hibernate</p>
+                  <p><strong>Testing &amp; Debugging:</strong> JUnit 5, Mockito, JaCoCo, k6 (load testing), Postman, Unit Testing, Debugging &amp; Troubleshooting</p>
+                  <p><strong>Version Control &amp; Collaboration:</strong> Git, GitHub, Code Review, Technical Documentation, Swagger/OpenAPI, Agile/Scrum</p>
+                  <p><strong>AI-Assisted Development:</strong> GitHub Copilot, Cursor, Claude Code, AI-assisted debugging, validating AI suggestions against source code</p>
+                  <p><strong>DevOps &amp; Cloud:</strong> Azure DevOps, Docker, Container Technologies, Kubernetes, Jenkins, CI/CD, AWS (EC2, S3, VPC, IAM), Linux/Unix</p>
+                  <p><strong>Domain &amp; Core Concepts:</strong> Financial Services Knowledge, Data Structures &amp; Algorithms, OOP, Computer Networks</p>
                 </div>
               </div>
 
@@ -153,10 +155,12 @@ export default function ResumeModal({ isOpen, onClose }) {
                       <span>Cert. No. SI-INT2025/304</span>
                     </div>
                     <ul className="list-disc list-inside pl-2 space-y-0.5 text-[11px]" style={{ color: '#000000' }}>
-                      <li>Engineered a full-stack Complaint Management System for 3 user roles, implementing 37 REST endpoints, 10 Spring Boot controllers, and 26 React pages across a layered controller–service–repository architecture (Java 21, JPA/Hibernate, React 19, Vite).</li>
-                      <li>Architected role-based access control (RBAC) across 32 protected endpoints with stateless Spring Security and JWT, eliminating server-side session overhead for horizontal scalability and documenting contracts via OpenAPI/Swagger.</li>
-                      <li>Resolved cross-database enum mapping errors between MySQL and PostgreSQL using custom JPA AttributeConverters, standardizing responses across 6 exception types via a global @RestControllerAdvice.</li>
-                      <li>Streamlined deployment to Render, Supabase, and Vercel by authoring multi-stage Dockerfiles and containerizing services into a reproducible 3-container Docker Compose stack (MySQL, Spring Boot, Nginx/React).</li>
+                      <li>Engineered a full-stack Complaint Management System for 3 user roles, implementing <strong>37 REST endpoints</strong>, 10 Spring Boot controllers, and <strong>26 React pages</strong> across a layered controller–service–repository architecture (Java 21, JPA/Hibernate, React 19, Vite).</li>
+                      <li>Architected role-based access control (<strong>RBAC</strong>) across <strong>32 protected endpoints</strong> with stateless <strong>Spring Security and JWT</strong>, enabling horizontal scalability and documenting contracts via <strong>OpenAPI/Swagger</strong>.</li>
+                      <li>Cut query time from 25 ms to under 1 ms (<strong>96% reduction</strong>) on 100,000-row tables with composite indexes and <strong>Pageable</strong> pagination, and raised throughput <strong>110%</strong> (80 to 168 req/sec) on a read-heavy endpoint with Spring Cache; load-tested a Dockerized API with <strong>k6</strong> (121 req/sec, p95 under 633 ms, 50 concurrent users, 0% errors).</li>
+                      <li>Reached <strong>85% service-layer test coverage</strong> (JaCoCo) by writing JUnit 5 and Mockito unit tests.</li>
+                      <li>Resolved cross-database enum mapping errors between MySQL and PostgreSQL using custom JPA <strong>AttributeConverters</strong>, standardizing responses across <strong>6 exception types</strong> via a global <strong>@RestControllerAdvice</strong>.</li>
+                      <li>Streamlined deployment to Render, Supabase, and Vercel by authoring multi-stage Dockerfiles and containerizing services into a reproducible <strong>3-container Docker Compose stack</strong> (MySQL, Spring Boot, Nginx/React).</li>
                     </ul>
                   </div>
 
@@ -167,12 +171,12 @@ export default function ResumeModal({ isOpen, onClose }) {
                       <span className="font-normal text-[10.5px]">Aug 2023 – Nov 2023</span>
                     </div>
                     <p className="italic text-slate-800 text-[10.5px]">
-                      Shri Software Solutions & Training Center (MSME, Govt. of India) | during Diploma
+                      Shri Software Solutions &amp; Training Center (MSME, Govt. of India) | during Diploma
                     </p>
                     <ul className="list-disc list-inside pl-2 space-y-0.5 text-[11px]" style={{ color: '#000000' }}>
-                      <li>Developed core business logic for complaint lifecycles, department routing, and SLA escalations, delivering 30 REST endpoints thoroughly validated via Postman within a modular Spring Boot architecture.</li>
-                      <li>Implemented a polyglot persistence architecture, routing relational complaint and user transactions to MySQL via JPA/Hibernate while streaming high-volume audit logs to MongoDB via Spring Data.</li>
-                      <li>Resolved 15+ authentication and validation edge cases, standardizing system-wide API error responses using centralized @ControllerAdvice and rigorous Git code reviews.</li>
+                      <li>Developed core business logic for complaint lifecycles, department routing, and SLA escalations, delivering <strong>30 REST endpoints</strong> validated via Postman within a modular Spring Boot architecture.</li>
+                      <li>Implemented a polyglot persistence architecture, routing relational complaint and user transactions to <strong>MySQL</strong> via JPA/Hibernate while streaming high-volume audit logs to <strong>MongoDB</strong> via Spring Data.</li>
+                      <li>Resolved <strong>15+ authentication and validation edge cases</strong>, standardizing API error responses using centralized <strong>@ControllerAdvice</strong>, API documentation, and Git code reviews.</li>
                     </ul>
                   </div>
                 </div>
@@ -192,8 +196,8 @@ export default function ResumeModal({ isOpen, onClose }) {
                       Spring Boot 3, FastAPI, React, TypeScript, MySQL, Solidity
                     </p>
                     <ul className="list-disc list-inside pl-2 space-y-0.5 text-[11px]" style={{ color: '#000000' }}>
-                      <li>Developed a 7-layer fraud engine using Tesseract OCR, OpenCV, SHA-256, and Merkle-root proofs on an Ethereum/Hardhat network, detecting tampered PDFs with 95% accuracy across a 40-document test suite and verifying 50 documents in ∼20 seconds.</li>
-                      <li>Architected a distributed system of 5 independent microservices (Spring Boot 3, FastAPI, React), integrating JWT-secured RBAC endpoints, multi-tenant MySQL schemas, ZXing QR generation, and automated PDF/ZIP batch verification.</li>
+                      <li>Architected a distributed system of <strong>5 independent microservices</strong> (Spring Boot 3, FastAPI, React), integrating JWT-secured RBAC endpoints, multi-tenant MySQL schemas, ZXing QR generation, and automated PDF/ZIP batch verification.</li>
+                      <li>Developed a 7-layer fraud engine using Tesseract OCR, OpenCV, SHA-256, and Merkle-root proofs on an Ethereum/Hardhat network, detecting tampered PDFs with <strong>95% accuracy</strong> across a 40-document test suite and verifying <strong>50 documents in ∼20 seconds</strong>.</li>
                     </ul>
                   </div>
 
@@ -202,11 +206,11 @@ export default function ResumeModal({ isOpen, onClose }) {
                       Full-Stack RAG Chat Platform
                     </p>
                     <p className="italic text-slate-800 text-[10.5px] mb-0.5">
-                      Next.js, Spring Boot, FastAPI, LangChain, ChromaDB, FAISS
+                      Next.js, React, Spring Boot, FastAPI, LangChain, ChromaDB, FAISS
                     </p>
                     <ul className="list-disc list-inside pl-2 space-y-0.5 text-[11px]" style={{ color: '#000000' }}>
-                      <li>Engineered an optimized retrieval pipeline using page-aware chunking, ChromaDB, and cross-encoder reranking, achieving 83.3% Recall@5, 0.83 MRR, 100% correct abstention, and a 76 ms average latency on a golden evaluation set.</li>
-                      <li>Architected a decoupled system across 3 microservices, implementing a Next.js frontend, a Spring Boot API gateway with JWT security and rate limiting, and a FastAPI backend with SSE-based streaming responses.</li>
+                      <li>Architected a decoupled system across <strong>3 microservices</strong>: a Next.js frontend, a Spring Boot API gateway with JWT security and rate limiting, and a FastAPI backend with SSE-based streaming responses.</li>
+                      <li>Engineered a retrieval pipeline using page-aware chunking, ChromaDB, and cross-encoder reranking, achieving <strong>83.3% Recall@5, 0.83 MRR</strong>, and a <strong>76 ms average retrieval latency</strong> on a golden evaluation set.</li>
                     </ul>
                   </div>
                 </div>
@@ -247,12 +251,12 @@ export default function ResumeModal({ isOpen, onClose }) {
               {/* Certifications & Training */}
               <div className="space-y-1">
                 <h2 style={{ color: '#000000', borderColor: '#000000' }} className="font-bold text-[12.5px] border-b pb-0.5">
-                  Certifications & Training
+                  Certifications &amp; Training
                 </h2>
                 <ul style={{ color: '#000000' }} className="list-disc list-inside space-y-0.5 text-[11px]">
-                  <li>AWS Cloud Computing Workshop (EC2, S3, VPC, IAM) – Tech Bodhi, Pune (Oct 2024)</li>
-                  <li>Advanced Java Programming – Shri Software Solutions & Training Center (Aug–Nov 2023)</li>
-                  <li>AI Applications Workflow using MATLAB – BVCOE Lavale, with MathWorks (Jan–Feb 2025)</li>
+                  <li><strong>AWS Cloud Computing Workshop (EC2, S3, VPC, IAM)</strong> – Tech Bodhi, Pune (Oct 2024)</li>
+                  <li><strong>Advanced Java Programming</strong> – Shri Software Solutions &amp; Training Center (Aug–Nov 2023)</li>
+                  <li><strong>AI Applications Workflow using MATLAB</strong> – BVCOE Lavale, with MathWorks (Jan–Feb 2025)</li>
                 </ul>
               </div>
 

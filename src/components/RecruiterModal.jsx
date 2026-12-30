@@ -30,16 +30,16 @@ export default function RecruiterModal({ isOpen, onClose, showToast }) {
         <div className="space-y-3 text-xs text-[#D4D4D8]">
           <div className="p-3 rounded-xl bg-[#171717] border border-[#262626] space-y-1">
             <p className="font-bold text-[#FFFFFF] font-mono">🎯 Target Role & Availability</p>
-            <p>Backend Engineer / Java Microservices Developer. Final-year Computer Engineering (CGPA 8.5, Graduating 2027).</p>
+            <p>Full Stack Developer (Java, Spring Boot, React, Node.js, JavaScript). B.E. Computer Engineering (CGPA 8.5, Expected 2027).</p>
           </div>
 
           <div className="p-3 rounded-xl bg-[#171717] border border-[#262626] space-y-1">
             <p className="font-bold text-[#22D3EE] font-mono">🚀 Core Highlights</p>
             <ul className="space-y-1 list-disc list-inside text-[#D4D4D8]">
-              <li><strong className="text-[#FFFFFF]">Spring Boot 3 & Microservices:</strong> 5-port local microservices architecture with JWT security & multi-tenant MySQL.</li>
-              <li><strong className="text-[#FFFFFF]">7-Layer Fraud Engine:</strong> SHA-256 cryptographic hashing, OCR document scanning, and Ethereum Merkle root proofing.</li>
-              <li><strong className="text-[#FFFFFF]">AI / RAG Integration:</strong> Document-grounded Q&A application using Python, LangChain, and vector embeddings.</li>
-              <li><strong className="text-[#FFFFFF]">Problem Solving & Cloud:</strong> Solved 111+ LeetCode problems (50 Days Badge 2026).</li>
+              <li><strong className="text-[#FFFFFF]">Internship Impact (Shorat Innovations):</strong> 37 REST endpoints, 26 React pages, RBAC across 32 endpoints (JWT), 96% query reduction (25 ms → &lt;1 ms), 110% throughput gain with Spring Cache, k6 load-tested (121 req/sec, p95 &lt;633 ms, 0% errors), and 85% JaCoCo test coverage.</li>
+              <li><strong className="text-[#FFFFFF]">Credential Validator Platform:</strong> 5 microservices &amp; 7-layer fraud engine (Tesseract OCR, OpenCV, SHA-256, Ethereum Merkle proofs) with 95% accuracy on a 40-doc test suite.</li>
+              <li><strong className="text-[#FFFFFF]">Full-Stack RAG Chat Platform:</strong> 3 microservices (Next.js, React, Spring Boot, FastAPI, ChromaDB, FAISS) achieving 83.3% Recall@5, 0.83 MRR, and 76 ms avg retrieval latency.</li>
+              <li><strong className="text-[#FFFFFF]">Problem Solving &amp; Testing:</strong> 120+ LeetCode problems solved, JUnit 5, Mockito, Docker Compose, Agile/Scrum, and AI-assisted development workflows.</li>
             </ul>
           </div>
 
@@ -49,8 +49,8 @@ export default function RecruiterModal({ isOpen, onClose, showToast }) {
               <p className="text-[10px] text-[#A1A1AA]">Engineering CGPA</p>
             </div>
             <div className="p-2.5 rounded-xl bg-[#171717] border border-[#262626]">
-              <p className="text-[#22D3EE] font-bold text-sm">111 Solved</p>
-              <p className="text-[10px] text-[#A1A1AA]">LeetCode Profile</p>
+              <p className="text-[#22D3EE] font-bold text-sm">120+ Solved</p>
+              <p className="text-[10px] text-[#A1A1AA]">LeetCode Problems</p>
             </div>
           </div>
         </div>

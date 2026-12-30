@@ -7,10 +7,10 @@ export default function CommandPalette({ isOpen, onClose }) {
 
   const items = [
     { label: '📁 View Credential Validator Platform', type: 'Project', href: '#projects' },
-    { label: '📁 View Retrieval-Augmented Generation (RAG) Platform', type: 'Project', href: '#projects' },
-    { label: '💼 Java Developer Intern - Shri Software Technologies', type: 'Experience', href: '#experience' },
-    { label: '💼 Network Engineer Intern - Shri Software Technologies', type: 'Experience', href: '#experience' },
-    { label: '⚡ Spring Boot 3, FastAPI, Kafka & AWS Matrix', type: 'Skills', href: '#stack' },
+    { label: '📁 View Full-Stack RAG Chat Platform', type: 'Project', href: '#projects' },
+    { label: '💼 Java Full Stack Development Intern - Shorat Innovations', type: 'Experience', href: '#experience' },
+    { label: '💼 Java Developer Intern - Shri Software Solutions', type: 'Experience', href: '#experience' },
+    { label: '⚡ Java, Spring Boot 3, React, Node.js, Docker & Cloud Matrix', type: 'Skills', href: '#stack' },
     { label: '🎓 B.E. Computer Engineering (Bharati Vidyapeeth)', type: 'Education', href: '#education' },
     { label: '✉ Contact Rohan Tidke (rohantidke6086@gmail.com)', type: 'Contact', href: '#contact' },
   ];

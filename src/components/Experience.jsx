@@ -9,27 +9,27 @@ export default function Experience() {
       badge: 'Internship',
       certId: 'Cert. No. SI-INT2025/304',
       points: [
-        'Developed and integrated 37 REST endpoints across 10 Spring Boot controllers and 26 React pages following a clean controller–service–repository layered architecture.',
-        'Implemented role-based access control (RBAC) across 32 protected endpoints using stateless Spring Security and JWT, eliminating server-side session overhead.',
-        'Resolved cross-database enum mapping differences between MySQL and PostgreSQL using custom JPA AttributeConverters.',
-        'Standardized error responses across 6 exception hierarchies using a centralized @RestControllerAdvice global exception handler.',
-        'Documented REST API schemas and data contracts using OpenAPI / Swagger specifications.'
+        'Engineered a full-stack Complaint Management System for 3 user roles, implementing 37 REST endpoints, 10 Spring Boot controllers, and 26 React pages across a layered controller–service–repository architecture (Java 21, JPA/Hibernate, React 19, Vite).',
+        'Architected role-based access control (RBAC) across 32 protected endpoints with stateless Spring Security and JWT, enabling horizontal scalability and documenting contracts via OpenAPI/Swagger.',
+        'Cut query time from 25 ms to under 1 ms (96% reduction) on 100,000-row tables with composite indexes and Pageable pagination, and raised throughput 110% (80 to 168 req/sec) on a read-heavy endpoint with Spring Cache; load-tested a Dockerized API with k6 (121 req/sec, p95 under 633 ms, 50 concurrent users, 0% errors).',
+        'Reached 85% service-layer test coverage (JaCoCo) by writing JUnit 5 and Mockito unit tests.',
+        'Resolved cross-database enum mapping errors between MySQL and PostgreSQL using custom JPA AttributeConverters, standardizing responses across 6 exception types via a global @RestControllerAdvice.',
+        'Streamlined deployment to Render, Supabase, and Vercel by authoring multi-stage Dockerfiles and containerizing services into a reproducible 3-container Docker Compose stack (MySQL, Spring Boot, Nginx/React).'
       ],
-      skills: ['Java 21', 'Spring Boot 3', 'Spring Security (JWT)', 'JPA / Hibernate', 'MySQL', 'React 19', 'REST APIs', 'OpenAPI']
+      skills: ['Java 21', 'Spring Boot 3', 'Spring Security (JWT)', 'React 19', 'Vite', 'JPA / Hibernate', 'MySQL', 'PostgreSQL', 'Spring Cache', 'JUnit 5', 'Mockito', 'JaCoCo', 'k6', 'Docker Compose', 'OpenAPI']
     },
     {
-      role: 'Java Developer Intern',
-      organization: 'Shri Software Technologies',
+      role: 'Java Developer Intern (Industrial Training)',
+      organization: 'Shri Software Solutions & Training Center (MSME, Govt. of India)',
       period: 'Aug 2023 – Nov 2023',
-      badge: 'Industrial Training',
-      certId: 'MSME Certified Training Center',
+      badge: 'Industrial Training · during Diploma',
+      certId: 'MSME, Govt. of India',
       points: [
-        'Developed and integrated REST APIs for complaint lifecycles, department routing, and status transitions.',
-        'Followed structured Git workflows, feature branching, and code review practices to maintain clean version control hygiene.',
-        'Worked with layered application architecture (Controller, Service, DAO/Repository) and implemented centralized exception handling.',
-        'Managed relational persistence schemas in MySQL using JPA and Hibernate ORM for reliable transaction management.'
+        'Developed core business logic for complaint lifecycles, department routing, and SLA escalations, delivering 30 REST endpoints validated via Postman within a modular Spring Boot architecture.',
+        'Implemented a polyglot persistence architecture, routing relational complaint and user transactions to MySQL via JPA/Hibernate while streaming high-volume audit logs to MongoDB via Spring Data.',
+        'Resolved 15+ authentication and validation edge cases, standardizing API error responses using centralized @ControllerAdvice, API documentation, and Git code reviews.'
       ],
-      skills: ['Java', 'Spring Boot', 'REST APIs', 'MySQL', 'JPA / Hibernate', 'Git Workflows', 'Code Reviews', 'Exception Handling']
+      skills: ['Java', 'Spring Boot', 'REST APIs', 'MySQL', 'MongoDB', 'JPA / Hibernate', 'Spring Data', 'Postman', '@ControllerAdvice', 'Git Code Reviews']
     }
   ];
 

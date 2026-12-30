@@ -21,18 +21,25 @@ export default function About({ onOpenResume }) {
           {/* Narrative Column */}
           <div className="lg:col-span-7 space-y-5 text-sm sm:text-base text-[#D4D4D8] leading-relaxed">
             <p>
-              I am a final-year <strong className="text-[#FFFFFF]">Computer Engineering</strong> student at{' '}
-              <strong className="text-[#FFFFFF]">Bharati Vidyapeeth's College of Engineering, Pune</strong>, graduating in{' '}
-              <span className="text-[#22D3EE] font-mono font-semibold">2027</span> with an academic record of{' '}
-              <span className="text-[#22D3EE] font-mono font-semibold">8.5 CGPA</span>.
+              I am a Computer Engineering student (B.E. graduating{' '}
+              <span className="text-[#22D3EE] font-mono font-semibold">2027</span>,{' '}
+              <span className="text-[#22D3EE] font-mono font-semibold">CGPA 8.5</span>) at{' '}
+              <strong className="text-[#FFFFFF]">Bharati Vidyapeeth&rsquo;s College of Engineering, Lavale, Pune</strong>, targeting{' '}
+              <strong className="text-[#FFFFFF]">Full Stack Developer</strong> roles.
             </p>
             
             <p>
-              My primary specialization is <strong className="text-[#FFFFFF]">Java Backend Engineering</strong>. I focus on architecting secure, reliable backend services using <strong className="text-[#FFFFFF]">Spring Boot</strong> and designing clean, intuitive <strong className="text-[#FFFFFF]">RESTful APIs</strong>. I have a deep interest in distributed systems, microservices communication, application security, databases, and scalable software architecture.
+              I have hands-on experience building end-to-end applications using{' '}
+              <strong className="text-[#FFFFFF]">JavaScript, HTML5, CSS3, React, Node.js, Java, and Spring Boot</strong>. During my internship, I delivered{' '}
+              <strong className="text-[#FFFFFF]">37 REST endpoints and 26 React pages</strong>, built microservices-based platforms, containerized services with{' '}
+              <strong className="text-[#FFFFFF]">Docker</strong>, and achieved <strong className="text-[#FFFFFF]">85% service-layer coverage</strong> with{' '}
+              <strong className="text-[#FFFFFF]">JUnit 5 and Mockito</strong>.
             </p>
 
             <p>
-              Through hands-on internship experience at tech organizations, I have developed a disciplined approach to software development—consistently following structured <strong className="text-[#FFFFFF]">Git workflows</strong>, participating in thorough <strong className="text-[#FFFFFF]">code reviews</strong>, implementing layered architecture (Controller–Service–Repository), and writing standardized exception handling.
+              I have solved <strong className="text-[#FFFFFF]">120+ LeetCode problems</strong> and am comfortable with{' '}
+              <strong className="text-[#FFFFFF]">Git/GitHub, Linux, unit testing, Agile/Scrum</strong>, and{' '}
+              <strong className="text-[#FFFFFF]">AI-assisted development workflows</strong> (GitHub Copilot, Cursor, Claude Code) while validating AI suggestions against source code.
             </p>
 
             {/* Core Values Badges */}
@@ -40,17 +47,17 @@ export default function About({ onOpenResume }) {
               <div className="rounded-xl border border-[#262626] bg-[#101010] p-3.5 space-y-1">
                 <div className="font-mono text-xs font-semibold text-[#3B82F6] flex items-center gap-1.5">
                   <span>🛡️</span>
-                  <span>Secure By Design</span>
+                  <span>Secure &amp; Tested</span>
                 </div>
-                <p className="text-xs text-[#A1A1AA]">Stateless JWT authentication, RBAC, input sanitization.</p>
+                <p className="text-xs text-[#A1A1AA]">Stateless JWT, RBAC, JUnit 5, Mockito (85% JaCoCo) &amp; k6 load testing.</p>
               </div>
 
               <div className="rounded-xl border border-[#262626] bg-[#101010] p-3.5 space-y-1">
                 <div className="font-mono text-xs font-semibold text-[#3B82F6] flex items-center gap-1.5">
                   <span>⚙️</span>
-                  <span>Clean Architecture</span>
+                  <span>Full Stack Delivery</span>
                 </div>
-                <p className="text-xs text-[#A1A1AA]">Separation of concerns, JPA/Hibernate, standardized DTOs.</p>
+                <p className="text-xs text-[#A1A1AA]">Spring Boot 3, Node.js/Express.js, React, Next.js, Angular &amp; Docker Compose.</p>
               </div>
 
               <div className="rounded-xl border border-[#262626] bg-[#101010] p-3.5 space-y-1">
@@ -58,7 +65,7 @@ export default function About({ onOpenResume }) {
                   <span>🧩</span>
                   <span>DSA Foundation</span>
                 </div>
-                <p className="text-xs text-[#A1A1AA]">200+ LeetCode problems solved with algorithmic rigor.</p>
+                <p className="text-xs text-[#A1A1AA]">120+ LeetCode problems solved with strong OOP &amp; CN fundamentals.</p>
               </div>
             </div>
 
@@ -135,24 +142,24 @@ export default function About({ onOpenResume }) {
               
               <ul className="space-y-2 text-xs text-[#D4D4D8]">
                 <li className="flex items-center justify-between">
-                  <span>Primary Language</span>
-                  <span className="font-mono font-semibold text-[#22D3EE]">Java (Modern Java / OOP)</span>
+                  <span>Target Role</span>
+                  <span className="font-mono font-semibold text-[#22D3EE]">Full Stack Developer</span>
                 </li>
                 <li className="flex items-center justify-between">
-                  <span>Backend Framework</span>
-                  <span className="font-mono font-semibold text-[#22D3EE]">Spring Boot 3 / Spring Security</span>
+                  <span>Backend Stack</span>
+                  <span className="font-mono font-semibold text-[#22D3EE]">Java / Spring Boot 3 / Node.js</span>
                 </li>
                 <li className="flex items-center justify-between">
-                  <span>API Protocol</span>
-                  <span className="font-mono font-semibold text-[#22D3EE]">RESTful APIs / OpenAPI Specs</span>
+                  <span>Frontend Stack</span>
+                  <span className="font-mono font-semibold text-[#22D3EE]">React / Next.js / Angular</span>
                 </li>
                 <li className="flex items-center justify-between">
-                  <span>Persistence Layer</span>
-                  <span className="font-mono font-semibold text-[#22D3EE]">MySQL / JPA / Hibernate</span>
+                  <span>Databases &amp; Testing</span>
+                  <span className="font-mono font-semibold text-[#22D3EE]">MySQL / PostgreSQL / JUnit 5</span>
                 </li>
                 <li className="flex items-center justify-between">
-                  <span>Version Control & Reviews</span>
-                  <span className="font-mono font-semibold text-[#22D3EE]">Git / GitHub PR Workflows</span>
+                  <span>Cloud &amp; Workflow</span>
+                  <span className="font-mono font-semibold text-[#22D3EE]">Docker / Azure DevOps / AWS</span>
                 </li>
               </ul>
             </div>

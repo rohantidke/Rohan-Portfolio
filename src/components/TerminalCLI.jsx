@@ -67,15 +67,17 @@ AVAILABLE CLI COMMANDS & SYSTEM DIRECTORIES:
         newLogs.push({
           type: 'output',
           text: `==================================================
-ROHAN TIDKE - FULL STACK & BACKEND SOFTWARE ENGINEER
+ROHAN TIDKE - FULL STACK DEVELOPER
 ==================================================
 • Status: Computer Engineering Student (B.E. graduating 2027, CGPA 8.5)
 • Institution: Bharati Vidyapeeth’s College of Engineering, Lavale, Pune
-• Professional Summary:
-  Hands-on software development experience building backend and full-stack applications
-  using Java, Spring Boot, REST APIs, and microservices. Built 37 REST endpoints during
-  an internship and solved 120+ LeetCode problems, with strong foundations in DSA, OOP,
-  backend development, and problem solving.`
+• Summary:
+  Targeting Full Stack Developer roles, with hands-on experience building end-to-end
+  applications using JavaScript, HTML5, CSS3, React, Node.js, Java, and Spring Boot.
+  Delivered 37 REST endpoints and 26 React pages during an internship, built microservices-
+  based platforms, containerized with Docker, tested with JUnit 5 and Mockito, and solved
+  120+ LeetCode problems. Comfortable with Git/GitHub, Linux, unit testing, Agile/Scrum,
+  and AI-assisted development workflows.`
         });
         break;
 
@@ -85,28 +87,38 @@ ROHAN TIDKE - FULL STACK & BACKEND SOFTWARE ENGINEER
         newLogs.push({
           type: 'output',
           text: `==================================================
-TECHNICAL SKILLS MATRIX (FROM OFFICIAL RESUME)
+TECHNICAL SKILLS MATRIX (FROM ATTACHED RESUME)
 ==================================================
-[1] Programming Languages:
-    • Java (Primary), Python, JavaScript, C++, SQL
+[1] Core Technologies:
+    • JavaScript, HTML5, CSS3
 
-[2] Backend Development:
-    • Spring Boot 3, Spring MVC, Spring Security (JWT), REST APIs, Microservices
+[2] Frontend Frameworks:
+    • Angular, React, Next.js, TypeScript, Vite
 
-[3] Persistence & Databases:
-    • JPA, Hibernate, MySQL, PostgreSQL, MongoDB, Redis
+[3] Backend Development:
+    • Java (Primary), Spring Boot 3, Spring MVC, Spring Security (JWT), REST APIs,
+      Microservices, FastAPI, Node.js, Express.js
 
-[4] Messaging & API Documentation:
-    • Apache Kafka, Swagger/OpenAPI
+[4] Languages & Databases:
+    • Python, C++, SQL, MySQL, PostgreSQL, MongoDB, Redis, JPA/Hibernate
 
-[5] Cloud & DevOps:
-    • AWS (EC2, S3, VPC, IAM), Docker, Kubernetes, Jenkins, CI/CD
+[5] Testing & Debugging:
+    • JUnit 5, Mockito, JaCoCo, k6 (load testing), Postman, Unit Testing,
+      Debugging & Troubleshooting
 
-[6] Build & Development Tools:
-    • Maven, Gradle, Git, IntelliJ IDEA, Visual Studio Code
+[6] Version Control & Collaboration:
+    • Git, GitHub, Code Review, Technical Documentation, Swagger/OpenAPI, Agile/Scrum
 
-[7] Core Concepts:
-    • Data Structures & Algorithms, Object-Oriented Programming (OOP), Computer Network (CN)`
+[7] AI-Assisted Development:
+    • GitHub Copilot, Cursor, Claude Code, AI-assisted debugging,
+      validating AI suggestions against source code
+
+[8] DevOps & Cloud:
+    • Azure DevOps, Docker, Container Technologies, Kubernetes, Jenkins, CI/CD,
+      AWS (EC2, S3, VPC, IAM), Linux/Unix
+
+[9] Domain & Core Concepts:
+    • Financial Services Knowledge, Data Structures & Algorithms, OOP, Computer Networks`
         });
         break;
 
@@ -118,17 +130,15 @@ TECHNICAL SKILLS MATRIX (FROM OFFICIAL RESUME)
           text: `==================================================
 FEATURED ENGINEERING PROJECTS
 ==================================================
-[1] Credential Validator Platform – Microservices Fraud Detection
+[1] Credential Validator Platform – Microservices-Based Fraud Detection
     • Stack: Spring Boot 3, FastAPI, React, TypeScript, MySQL, Solidity
-    • 7-Layer Fraud Engine: Tesseract OCR, OpenCV, SHA-256, and Merkle-root proofs on an Ethereum/Hardhat network.
-    • Results: 95% detection accuracy across 40-document test suite, verifying 50 documents in ∼20 seconds.
-    • Architecture: 5 independent microservices with JWT-secured RBAC endpoints, multi-tenant MySQL schemas, ZXing QR generation, automated PDF/ZIP batch verification.
+    • Architecture: 5 independent microservices (Spring Boot 3, FastAPI, React) with JWT-secured RBAC endpoints, multi-tenant MySQL schemas, ZXing QR generation, and automated PDF/ZIP batch verification.
+    • 7-Layer Fraud Engine: Tesseract OCR, OpenCV, SHA-256, and Merkle-root proofs on an Ethereum/Hardhat network (95% accuracy across 40-doc test suite, verifying 50 docs in ∼20 seconds).
 
 [2] Full-Stack RAG Chat Platform
-    • Stack: Next.js, Spring Boot, FastAPI, LangChain, ChromaDB, FAISS
-    • Optimized Pipeline: Page-aware chunking, ChromaDB, cross-encoder reranking.
-    • Evaluation: 83.3% Recall@5, 0.83 MRR, 100% correct abstention, 76 ms average latency on golden evaluation set.
-    • Architecture: Decoupled 3-microservice system (Next.js frontend, Spring Boot API gateway with JWT & rate limiting, FastAPI backend with SSE streaming).`
+    • Stack: Next.js, React, Spring Boot, FastAPI, LangChain, ChromaDB, FAISS
+    • Architecture: 3 decoupled microservices (Next.js frontend, Spring Boot API gateway with JWT & rate limiting, FastAPI backend with SSE-based streaming).
+    • Retrieval Pipeline: Page-aware chunking, ChromaDB, and cross-encoder reranking achieving 83.3% Recall@5, 0.83 MRR, and 76 ms average retrieval latency on a golden evaluation set.`
         });
         break;
 
@@ -143,18 +153,20 @@ PROFESSIONAL WORK EXPERIENCE
     • Company: Shorat Innovations Pvt. Ltd., Pune (Cert. No. SI-INT2025/304)
     • Timeline: Jan 2026 – Feb 2026
     • Highlights:
-      - Full-stack Complaint Management System for 3 user roles, 37 REST endpoints, 10 Spring Boot controllers, 26 React pages (Java 21, JPA/Hibernate, React 19, Vite).
-      - Stateless RBAC across 32 protected endpoints using Spring Security + JWT, documented via OpenAPI/Swagger.
-      - Resolved cross-database enum mapping errors with custom JPA AttributeConverters; standardized responses across 6 exception types via @RestControllerAdvice.
-      - Containerized services into 3-container Docker Compose stack (MySQL, Spring Boot, Nginx/React); deployed to Render, Supabase, Vercel.
+      - Full-stack Complaint Management System for 3 roles: 37 REST endpoints, 10 Spring Boot controllers, 26 React pages (Java 21, JPA/Hibernate, React 19, Vite).
+      - Stateless RBAC across 32 protected endpoints using Spring Security & JWT; OpenAPI/Swagger docs.
+      - Cut query time 25 ms → <1 ms (96% reduction) on 100k-row tables (composite indexes, Pageable); raised throughput 110% (80 → 168 req/sec) with Spring Cache; k6 load-tested Dockerized API (121 req/sec, p95 <633 ms, 50 concurrent users, 0% errors).
+      - Reached 85% service-layer test coverage (JaCoCo) with JUnit 5 and Mockito.
+      - Fixed MySQL/PostgreSQL enum mapping with custom JPA AttributeConverters; standardized 6 exception types via global @RestControllerAdvice.
+      - Deployed to Render, Supabase, Vercel with multi-stage Dockerfiles & 3-container Docker Compose stack (MySQL, Spring Boot, Nginx/React).
 
 [2] Java Developer Intern (Industrial Training)
-    • Company: Shri Software Solutions & Training Center (MSME, Govt. of India)
+    • Company: Shri Software Solutions & Training Center (MSME, Govt. of India) | during Diploma
     • Timeline: Aug 2023 – Nov 2023
     • Highlights:
-      - Developed core business logic for complaint lifecycles and SLA escalations; delivered 30 REST endpoints thoroughly validated via Postman.
+      - Developed complaint lifecycles, department routing, and SLA escalations: 30 REST endpoints validated via Postman.
       - Polyglot persistence: MySQL via JPA/Hibernate for relational data, MongoDB via Spring Data for high-volume audit logs.
-      - Resolved 15+ authentication and validation edge cases via centralized @ControllerAdvice.`
+      - Resolved 15+ authentication and validation edge cases; centralized @ControllerAdvice, API docs, and Git code reviews.`
         });
         break;
 

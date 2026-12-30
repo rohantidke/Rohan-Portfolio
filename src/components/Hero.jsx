@@ -39,31 +39,31 @@ export default function Hero({ onOpenRecruiter, onOpenResume, showToast }) {
               Rohan Tidke
             </h1>
             <p className="text-lg sm:text-xl font-semibold font-mono text-[#3B82F6]">
-              Java Backend Developer | Spring Boot | Microservices
+              Full Stack Developer | Java &amp; Spring Boot | React &amp; Node.js
             </p>
           </div>
 
-          {/* Exact Supporting Text requested by recruiter guidelines */}
+          {/* Exact Supporting Text from Latest Resume */}
           <p className="max-w-xl text-sm sm:text-base leading-relaxed text-[#D4D4D8] font-normal">
-            I build secure REST APIs, scalable backend services, and reliable software systems. I enjoy solving challenging problems and turning complex requirements into practical solutions.
+            Computer Engineering student (B.E. graduating 2027, CGPA 8.5) targeting Full Stack Developer roles, with hands-on experience building end-to-end applications using JavaScript, HTML5, CSS3, React, Node.js, Java, and Spring Boot. Delivered 37 REST endpoints and 26 React pages during an internship, containerized with Docker, tested with JUnit 5 and Mockito, and solved 120+ LeetCode problems.
           </p>
 
           {/* Quick Technical Badges */}
           <div className="flex flex-wrap items-center gap-2 pt-1 font-mono text-xs">
             <span className="rounded-md border border-[#262626] bg-[#101010] px-2.5 py-1 text-[#D4D4D8]">
-              ☕ Java 21
+              ☕ Java 21 / Spring Boot 3
             </span>
             <span className="rounded-md border border-[#262626] bg-[#101010] px-2.5 py-1 text-[#D4D4D8]">
-              🌱 Spring Boot 3
+              ⚛️ React / Next.js / Angular
             </span>
             <span className="rounded-md border border-[#262626] bg-[#101010] px-2.5 py-1 text-[#D4D4D8]">
-              🔐 Spring Security & JWT
+              🟢 Node.js / Express.js
             </span>
             <span className="rounded-md border border-[#262626] bg-[#101010] px-2.5 py-1 text-[#D4D4D8]">
-              🗄️ MySQL / JPA
+              🐳 Docker / JUnit 5 / k6
             </span>
             <span className="rounded-md border border-[#3B82F6]/40 bg-[#3B82F6]/10 px-2.5 py-1 text-[#3B82F6] font-bold">
-              🧩 200+ LeetCode Solved
+              🧩 120+ LeetCode Solved
             </span>
           </div>
 
