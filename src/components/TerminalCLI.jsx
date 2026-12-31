@@ -67,17 +67,16 @@ AVAILABLE CLI COMMANDS & SYSTEM DIRECTORIES:
         newLogs.push({
           type: 'output',
           text: `==================================================
-ROHAN TIDKE - FULL STACK DEVELOPER
+ROHAN TIDKE - BACKEND DEVELOPER / SOFTWARE DEVELOPER
 ==================================================
 • Status: Computer Engineering Student (B.E. graduating 2027, CGPA 8.5)
 • Institution: Bharati Vidyapeeth’s College of Engineering, Lavale, Pune
 • Summary:
-  Targeting Full Stack Developer roles, with hands-on experience building end-to-end
-  applications using JavaScript, HTML5, CSS3, React, Node.js, Java, and Spring Boot.
-  Delivered 37 REST endpoints and 26 React pages during an internship, built microservices-
-  based platforms, containerized with Docker, tested with JUnit 5 and Mockito, and solved
-  200+ LeetCode problems. Comfortable with Git/GitHub, Linux, unit testing, Agile/Scrum,
-  and AI-assisted development workflows.`
+  Primarily focused on Backend Developer & Software Developer roles—building secure
+  REST APIs, microservices, and reliable software systems with Java, Spring Boot 3,
+  SQL/NoSQL databases, Docker, and JUnit 5/Mockito. Delivered 37 REST endpoints (and
+  26 React pages) during an internship, with additional full-stack capability across
+  React, Node.js, and JavaScript, and solved 200+ LeetCode problems.`
         });
         break;
 
@@ -273,7 +272,7 @@ DIRECT CONTACT DIRECTORY
           type: 'success',
           text: `==================================================
 🎉 OFFER ACCEPTED! 
-Rohan Tidke is available for Software Engineering & Full Stack roles.
+Rohan Tidke is available for Backend Developer & Software Developer roles.
 Direct Contact: rohantidke6086@gmail.com | +91-8208391705
 ==================================================`
         });

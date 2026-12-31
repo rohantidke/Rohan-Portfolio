@@ -1,43 +1,16 @@
-// Centralized Skills Configuration extracted 100% from Rohan's Latest Attached Resume (Full Stack Developer)
+// Centralized Skills Configuration extracted 100% from Rohan's Latest Attached Resume
+// Prioritized visually for Backend Developer / Software Developer roles while preserving all skills.
 export const backendCoreSkills = [
-  { name: 'Java / Spring Boot 3', note: 'Primary Language · Spring MVC, Spring Security (JWT)', tag: 'Backend' },
-  { name: 'React / Next.js / Angular', note: 'TypeScript, JavaScript, HTML5, CSS3 & Vite', tag: 'Frontend' },
-  { name: 'Node.js / Express.js', note: 'REST APIs, Microservices & FastAPI Services', tag: 'Full Stack' },
+  { name: 'Java / Spring Boot 3', note: 'Primary Language · Spring MVC, REST APIs & Microservices', tag: 'Backend' },
+  { name: 'Spring Security (JWT)', note: 'Stateless RBAC Across 32 Protected Endpoints', tag: 'Security' },
   { name: 'MySQL / PostgreSQL', note: 'JPA/Hibernate, MongoDB, Redis & Composite Indexing', tag: 'Databases' },
   { name: 'JUnit 5 / Mockito / k6', note: 'JaCoCo (85% Coverage), Load Testing & Postman', tag: 'Testing' },
   { name: 'Docker / Azure DevOps', note: 'Kubernetes, Jenkins, CI/CD, AWS & Linux/Unix', tag: 'DevOps' },
-  { name: 'AI-Assisted Dev', note: 'GitHub Copilot, Cursor & Claude Code Workflows', tag: 'AI Workflow' }
+  { name: 'Node.js / Express.js', note: 'FastAPI, REST Services & SSE Streaming', tag: 'APIs' },
+  { name: 'React / Next.js / Angular', note: 'TypeScript, JavaScript, HTML5, CSS3 & Vite', tag: 'Frontend' }
 ];
 
 export const skillCategories = [
-  {
-    id: 'core-technologies',
-    category: 'Core Technologies',
-    icon: '🌐',
-    badge: 'Web Core',
-    badgeColor: 'border-sky-500/30 text-sky-300 bg-sky-500/10',
-    description: 'Foundational web technologies for building responsive end-to-end applications.',
-    skills: [
-      { name: 'JavaScript', note: 'End-to-End Frontend & Backend Applications', priority: true },
-      { name: 'HTML5', note: 'Semantic Markup & Accessible Page Structure', priority: true },
-      { name: 'CSS3', note: 'Responsive Styling & Modern Layouts', priority: true }
-    ]
-  },
-  {
-    id: 'frontend-frameworks',
-    category: 'Frontend Frameworks',
-    icon: '💻',
-    badge: 'Client UI',
-    badgeColor: 'border-cyan-500/30 text-cyan-300 bg-cyan-500/10',
-    description: 'Modern component-based frontend frameworks, TypeScript, and fast build tooling.',
-    skills: [
-      { name: 'Angular', note: 'Structured Frontend Application Framework', priority: false },
-      { name: 'React', note: 'React 19 · 26 Pages Built During Internship', priority: true },
-      { name: 'Next.js', note: 'Full-Stack RAG Chat Platform Frontend', priority: true },
-      { name: 'TypeScript', note: 'Credential Validator & Type-Safe UI', priority: false },
-      { name: 'Vite', note: 'Fast Development & Production Build Tooling', priority: false }
-    ]
-  },
   {
     id: 'backend-development',
     category: 'Backend Development',
@@ -53,7 +26,7 @@ export const skillCategories = [
       { name: 'REST APIs', note: 'OpenAPI/Swagger Contracts & Error Standards', priority: true },
       { name: 'Microservices', note: '5-Service & 3-Service Distributed Systems', priority: true },
       { name: 'FastAPI', note: 'OCR Fraud Engine & SSE RAG Streaming Service', priority: false },
-      { name: 'Node.js', note: 'JavaScript Runtime for Full-Stack Services', priority: false },
+      { name: 'Node.js', note: 'JavaScript Runtime for Server-Side Services', priority: false },
       { name: 'Express.js', note: 'Lightweight Node.js Web & API Framework', priority: false }
     ]
   },
@@ -93,6 +66,38 @@ export const skillCategories = [
     ]
   },
   {
+    id: 'domain-core-concepts',
+    category: 'Domain & Core Concepts',
+    icon: '🧠',
+    badge: 'Fundamentals',
+    badgeColor: 'border-rose-500/30 text-rose-300 bg-rose-500/10',
+    description: 'Core computer science foundations and domain knowledge listed on the resume.',
+    skills: [
+      { name: 'Data Structures & Algorithms', note: '200+ LeetCode Problems Solved', priority: true },
+      { name: 'OOP', note: 'Clean Modular & Layered Design', priority: true },
+      { name: 'Computer Networks', note: 'HTTP, REST, Stateless Security & Networking', priority: false },
+      { name: 'Financial Services Knowledge', note: 'Domain Understanding Listed on Resume', priority: false }
+    ]
+  },
+  {
+    id: 'devops-cloud',
+    category: 'DevOps & Cloud',
+    icon: '☁️',
+    badge: 'Infrastructure',
+    badgeColor: 'border-amber-500/30 text-amber-300 bg-amber-500/10',
+    description: 'Containerization, CI/CD pipelines, cloud platforms, and Unix/Linux environments.',
+    skills: [
+      { name: 'Docker', note: 'Multi-Stage Dockerfiles & 3-Container Compose', priority: true },
+      { name: 'Azure DevOps', note: 'DevOps Workflows & Pipeline Tooling', priority: false },
+      { name: 'Container Technologies', note: 'Reproducible MySQL, Spring Boot & Nginx Stacks', priority: false },
+      { name: 'Kubernetes', note: 'Container Orchestration Fundamentals', priority: false },
+      { name: 'Jenkins', note: 'Automated Build & Pipeline Servers', priority: false },
+      { name: 'CI/CD', note: 'Render, Supabase & Vercel Deployments', priority: false },
+      { name: 'AWS (EC2, S3, VPC, IAM)', note: 'Cloud Computing Workshop (Tech Bodhi, Pune)', priority: false },
+      { name: 'Linux/Unix', note: 'CLI Operations & Server Environments', priority: false }
+    ]
+  },
+  {
     id: 'version-control-collaboration',
     category: 'Version Control & Collaboration',
     icon: '🤝',
@@ -109,6 +114,34 @@ export const skillCategories = [
     ]
   },
   {
+    id: 'core-technologies',
+    category: 'Core Technologies',
+    icon: '🌐',
+    badge: 'Web Core',
+    badgeColor: 'border-sky-500/30 text-sky-300 bg-sky-500/10',
+    description: 'Foundational web technologies supporting end-to-end software development.',
+    skills: [
+      { name: 'JavaScript', note: 'Frontend & Node.js Application Development', priority: false },
+      { name: 'HTML5', note: 'Semantic Markup & Accessible Page Structure', priority: false },
+      { name: 'CSS3', note: 'Responsive Styling & Modern Layouts', priority: false }
+    ]
+  },
+  {
+    id: 'frontend-frameworks',
+    category: 'Frontend Frameworks',
+    icon: '💻',
+    badge: 'Client UI',
+    badgeColor: 'border-cyan-500/30 text-cyan-300 bg-cyan-500/10',
+    description: 'Modern component-based frontend frameworks, TypeScript, and fast build tooling.',
+    skills: [
+      { name: 'React', note: 'React 19 · 26 Pages Built During Internship', priority: false },
+      { name: 'Next.js', note: 'RAG Chat Platform Client Frontend', priority: false },
+      { name: 'Angular', note: 'Structured Frontend Application Framework', priority: false },
+      { name: 'TypeScript', note: 'Credential Validator & Type-Safe UI', priority: false },
+      { name: 'Vite', note: 'Fast Development & Production Build Tooling', priority: false }
+    ]
+  },
+  {
     id: 'ai-assisted-development',
     category: 'AI-Assisted Development',
     icon: '🤖',
@@ -117,42 +150,10 @@ export const skillCategories = [
     description: 'Pragmatic AI coding assistants paired with disciplined source-code verification.',
     skills: [
       { name: 'GitHub Copilot', note: 'Accelerated Code Authoring & Boilerplate', priority: false },
-      { name: 'Cursor', note: 'AI-Native Editor for Full-Stack Iteration', priority: false },
+      { name: 'Cursor', note: 'AI-Native Editor for Software Iteration', priority: false },
       { name: 'Claude Code', note: 'Agentic Refactoring & Codebase Analysis', priority: false },
       { name: 'AI-assisted debugging', note: 'Faster Root-Cause Investigation', priority: false },
       { name: 'Validating AI suggestions against source code', note: 'Manual Verification & Correctness Checks', priority: true }
-    ]
-  },
-  {
-    id: 'devops-cloud',
-    category: 'DevOps & Cloud',
-    icon: '☁️',
-    badge: 'Infrastructure',
-    badgeColor: 'border-amber-500/30 text-amber-300 bg-amber-500/10',
-    description: 'Containerization, CI/CD pipelines, cloud platforms, and Unix/Linux environments.',
-    skills: [
-      { name: 'Azure DevOps', note: 'DevOps Workflows & Pipeline Tooling', priority: false },
-      { name: 'Docker', note: 'Multi-Stage Dockerfiles & 3-Container Compose', priority: true },
-      { name: 'Container Technologies', note: 'Reproducible MySQL, Spring Boot & Nginx Stacks', priority: false },
-      { name: 'Kubernetes', note: 'Container Orchestration Fundamentals', priority: false },
-      { name: 'Jenkins', note: 'Automated Build & Pipeline Servers', priority: false },
-      { name: 'CI/CD', note: 'Render, Supabase & Vercel Deployments', priority: false },
-      { name: 'AWS (EC2, S3, VPC, IAM)', note: 'Cloud Computing Workshop (Tech Bodhi, Pune)', priority: false },
-      { name: 'Linux/Unix', note: 'CLI Operations & Server Environments', priority: false }
-    ]
-  },
-  {
-    id: 'domain-core-concepts',
-    category: 'Domain & Core Concepts',
-    icon: '🧠',
-    badge: 'Fundamentals',
-    badgeColor: 'border-rose-500/30 text-rose-300 bg-rose-500/10',
-    description: 'Core computer science foundations and domain knowledge listed on the resume.',
-    skills: [
-      { name: 'Financial Services Knowledge', note: 'Domain Understanding Listed on Resume', priority: false },
-      { name: 'Data Structures & Algorithms', note: '200+ LeetCode Problems Solved', priority: true },
-      { name: 'OOP', note: 'Clean Modular & Layered Design', priority: true },
-      { name: 'Computer Networks', note: 'HTTP, REST, Stateless Security & Networking', priority: false }
     ]
   },
   {

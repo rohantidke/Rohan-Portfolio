@@ -24,14 +24,15 @@ export default function About({ onOpenResume }) {
               I am a Computer Engineering student (B.E. graduating{' '}
               <span className="text-[#22D3EE] font-mono font-semibold">2027</span>,{' '}
               <span className="text-[#22D3EE] font-mono font-semibold">CGPA 8.5</span>) at{' '}
-              <strong className="text-[#FFFFFF]">Bharati Vidyapeeth&rsquo;s College of Engineering, Lavale, Pune</strong>, targeting{' '}
-              <strong className="text-[#FFFFFF]">Full Stack Developer</strong> roles.
+              <strong className="text-[#FFFFFF]">Bharati Vidyapeeth&rsquo;s College of Engineering, Lavale, Pune</strong>, primarily focused on{' '}
+              <strong className="text-[#FFFFFF]">Backend Developer &amp; Software Developer</strong> roles.
             </p>
             
             <p>
-              I have hands-on experience building end-to-end applications using{' '}
-              <strong className="text-[#FFFFFF]">JavaScript, HTML5, CSS3, React, Node.js, Java, and Spring Boot</strong>. During my internship, I delivered{' '}
-              <strong className="text-[#FFFFFF]">37 REST endpoints and 26 React pages</strong>, built microservices-based platforms, containerized services with{' '}
+              My core focus is building secure, scalable backend systems and APIs using{' '}
+              <strong className="text-[#FFFFFF]">Java, Spring Boot 3, REST APIs, microservices, MySQL, PostgreSQL, and MongoDB</strong>, along with end-to-end capability in{' '}
+              <strong className="text-[#FFFFFF]">JavaScript, React, and Node.js</strong>. During my internship, I delivered{' '}
+              <strong className="text-[#FFFFFF]">37 REST endpoints and 26 React pages</strong>, containerized services with{' '}
               <strong className="text-[#FFFFFF]">Docker</strong>, and achieved <strong className="text-[#FFFFFF]">85% service-layer coverage</strong> with{' '}
               <strong className="text-[#FFFFFF]">JUnit 5 and Mockito</strong>.
             </p>
@@ -55,9 +56,9 @@ export default function About({ onOpenResume }) {
               <div className="rounded-xl border border-[#262626] bg-[#101010] p-3.5 space-y-1">
                 <div className="font-mono text-xs font-semibold text-[#3B82F6] flex items-center gap-1.5">
                   <span>⚙️</span>
-                  <span>Full Stack Delivery</span>
+                  <span>Backend &amp; Systems</span>
                 </div>
-                <p className="text-xs text-[#A1A1AA]">Spring Boot 3, Node.js/Express.js, React, Next.js, Angular &amp; Docker Compose.</p>
+                <p className="text-xs text-[#A1A1AA]">Spring Boot 3, REST APIs, Microservices, Node.js/Express.js &amp; Docker Compose.</p>
               </div>
 
               <div className="rounded-xl border border-[#262626] bg-[#101010] p-3.5 space-y-1">
@@ -142,24 +143,24 @@ export default function About({ onOpenResume }) {
               
               <ul className="space-y-2 text-xs text-[#D4D4D8]">
                 <li className="flex items-center justify-between">
-                  <span>Target Role</span>
-                  <span className="font-mono font-semibold text-[#22D3EE]">Full Stack Developer</span>
+                  <span>Primary Focus</span>
+                  <span className="font-mono font-semibold text-[#22D3EE]">Backend / Software Developer</span>
                 </li>
                 <li className="flex items-center justify-between">
-                  <span>Backend Stack</span>
-                  <span className="font-mono font-semibold text-[#22D3EE]">Java / Spring Boot 3 / Node.js</span>
+                  <span>Core Backend Stack</span>
+                  <span className="font-mono font-semibold text-[#22D3EE]">Java / Spring Boot 3 / Microservices</span>
                 </li>
                 <li className="flex items-center justify-between">
-                  <span>Frontend Stack</span>
-                  <span className="font-mono font-semibold text-[#22D3EE]">React / Next.js / Angular</span>
+                  <span>APIs &amp; Security</span>
+                  <span className="font-mono font-semibold text-[#22D3EE]">REST APIs / Spring Security (JWT)</span>
                 </li>
                 <li className="flex items-center justify-between">
                   <span>Databases &amp; Testing</span>
-                  <span className="font-mono font-semibold text-[#22D3EE]">MySQL / PostgreSQL / JUnit 5</span>
+                  <span className="font-mono font-semibold text-[#22D3EE]">MySQL / PostgreSQL / JUnit 5 / k6</span>
                 </li>
                 <li className="flex items-center justify-between">
-                  <span>Cloud &amp; Workflow</span>
-                  <span className="font-mono font-semibold text-[#22D3EE]">Docker / Azure DevOps / AWS</span>
+                  <span>Additional Stack &amp; Cloud</span>
+                  <span className="font-mono font-semibold text-[#22D3EE]">React / Node.js / Docker / AWS</span>
                 </li>
               </ul>
             </div>

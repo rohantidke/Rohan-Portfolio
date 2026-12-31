@@ -26,7 +26,7 @@ export default function Hero({ onOpenRecruiter, onOpenResume, showToast }) {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#22D3EE] opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-[#22D3EE]"></span>
               </span>
-              Available for Software Engineering Roles
+              Available for Backend &amp; Software Developer Roles
             </span>
             <span className="hidden sm:inline-flex items-center rounded-full border border-[#262626] bg-[#101010] px-2.5 py-1 text-[11px] font-mono text-[#A1A1AA]">
               Pune, India
@@ -39,13 +39,13 @@ export default function Hero({ onOpenRecruiter, onOpenResume, showToast }) {
               Rohan Tidke
             </h1>
             <p className="text-lg sm:text-xl font-semibold font-mono text-[#3B82F6]">
-              Full Stack Developer | Java &amp; Spring Boot | React &amp; Node.js
+              Backend Developer | Software Developer | Java &amp; Spring Boot
             </p>
           </div>
 
-          {/* Exact Supporting Text from Latest Resume */}
+          {/* Supporting Text Focused on Backend / Software Development */}
           <p className="max-w-xl text-sm sm:text-base leading-relaxed text-[#D4D4D8] font-normal">
-            Computer Engineering student (B.E. graduating 2027, CGPA 8.5) targeting Full Stack Developer roles, with hands-on experience building end-to-end applications using JavaScript, HTML5, CSS3, React, Node.js, Java, and Spring Boot. Delivered 37 REST endpoints and 26 React pages during an internship, containerized with Docker, tested with JUnit 5 and Mockito, and solved 200+ LeetCode problems.
+            Computer Engineering student (B.E. graduating 2027, CGPA 8.5) primarily focused on Backend Developer and Software Developer roles—building secure REST APIs, microservices, and reliable systems with Java, Spring Boot 3, SQL/NoSQL, Docker, and JUnit 5/Mockito. Delivered 37 REST endpoints (and 26 React pages) during an internship, with full-stack capability across React, Node.js, and JavaScript, and solved 200+ LeetCode problems.
           </p>
 
           {/* Quick Technical Badges */}
@@ -54,10 +54,10 @@ export default function Hero({ onOpenRecruiter, onOpenResume, showToast }) {
               ☕ Java 21 / Spring Boot 3
             </span>
             <span className="rounded-md border border-[#262626] bg-[#101010] px-2.5 py-1 text-[#D4D4D8]">
-              ⚛️ React / Next.js / Angular
+              🔐 Spring Security / REST APIs
             </span>
             <span className="rounded-md border border-[#262626] bg-[#101010] px-2.5 py-1 text-[#D4D4D8]">
-              🟢 Node.js / Express.js
+              🗄️ MySQL / PostgreSQL / Redis
             </span>
             <span className="rounded-md border border-[#262626] bg-[#101010] px-2.5 py-1 text-[#D4D4D8]">
               🐳 Docker / JUnit 5 / k6

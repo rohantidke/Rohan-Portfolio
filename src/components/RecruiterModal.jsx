@@ -30,7 +30,7 @@ export default function RecruiterModal({ isOpen, onClose, showToast }) {
         <div className="space-y-3 text-xs text-[#D4D4D8]">
           <div className="p-3 rounded-xl bg-[#171717] border border-[#262626] space-y-1">
             <p className="font-bold text-[#FFFFFF] font-mono">🎯 Target Role & Availability</p>
-            <p>Full Stack Developer (Java, Spring Boot, React, Node.js, JavaScript). B.E. Computer Engineering (CGPA 8.5, Expected 2027).</p>
+            <p>Backend Developer / Software Developer (Java, Spring Boot 3, Microservices, REST APIs, SQL/NoSQL, with full-stack delivery in React &amp; Node.js). B.E. Computer Engineering (CGPA 8.5, Expected 2027).</p>
           </div>
 
           <div className="p-3 rounded-xl bg-[#171717] border border-[#262626] space-y-1">

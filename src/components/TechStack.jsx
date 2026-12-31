@@ -8,10 +8,11 @@ export default function TechStack() {
   // Filter groups
   const filterTabs = [
     { id: 'all', label: `All Categories (${skillCategories.length})` },
-    { id: 'fullstack', label: 'Full Stack & Web' },
+    { id: 'backend', label: 'Backend & APIs' },
     { id: 'data', label: 'Languages & DBs' },
-    { id: 'testing', label: 'Testing & Collaboration' },
+    { id: 'testing', label: 'Testing & Collab' },
     { id: 'cloud', label: 'DevOps & Cloud' },
+    { id: 'frontend', label: 'Frontend & Web' },
     { id: 'ai', label: 'AI & Projects' },
     { id: 'core', label: 'Domain & Core' },
   ];
@@ -19,10 +20,11 @@ export default function TechStack() {
   // Map category to filter tab
   const matchesFilter = (catId, tabId) => {
     if (tabId === 'all') return true;
-    if (tabId === 'fullstack') return ['core-technologies', 'frontend-frameworks', 'backend-development'].includes(catId);
+    if (tabId === 'backend') return ['backend-development'].includes(catId);
     if (tabId === 'data') return ['languages-databases'].includes(catId);
     if (tabId === 'testing') return ['testing-debugging', 'version-control-collaboration'].includes(catId);
     if (tabId === 'cloud') return ['devops-cloud'].includes(catId);
+    if (tabId === 'frontend') return ['core-technologies', 'frontend-frameworks'].includes(catId);
     if (tabId === 'ai') return ['ai-assisted-development', 'projects-applied-tech'].includes(catId);
     if (tabId === 'core') return ['domain-core-concepts'].includes(catId);
     return true;
@@ -68,7 +70,7 @@ export default function TechStack() {
               All Technical Skills (From Latest Resume)
             </h2>
             <p className="text-sm text-[#A1A1AA] max-w-2xl">
-              100% aligned with the attached <strong className="text-[#FFFFFF] font-mono">Rohan_Tidke_Resume.pdf</strong> across all {skillCategories.length} categories, covering Full Stack, Testing, AI-Assisted Development, DevOps &amp; Cloud, and Core CS.
+              Prioritized for <strong className="text-[#FFFFFF]">Backend Developer &amp; Software Developer</strong> roles, with all {skillCategories.length} skill categories verified against <strong className="text-[#FFFFFF] font-mono">Rohan_Tidke_Resume.pdf</strong>.
             </p>
           </div>
 
@@ -82,7 +84,7 @@ export default function TechStack() {
           </div>
         </div>
 
-        {/* 1. VISUAL PRIORITY: Core Full Stack & Engineering Showcase */}
+        {/* 1. VISUAL PRIORITY: Core Backend & Software Engineering Showcase */}
         <div className="rounded-2xl border border-[#262626] bg-[#101010] p-6 sm:p-8 shadow-xl space-y-5">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#262626] pb-4">
             <div className="space-y-1">
@@ -93,7 +95,7 @@ export default function TechStack() {
                 </span>
               </div>
               <h3 className="text-lg sm:text-xl font-bold text-[#FFFFFF]">
-                Full Stack Engineering, Testing &amp; Distributed Systems
+                Backend Development, Software Architecture &amp; Testing
               </h3>
             </div>
             <span className="text-xs font-mono text-[#A1A1AA] bg-[#171717] border border-[#262626] px-3 py-1 rounded-full shrink-0 self-start sm:self-auto">
@@ -102,7 +104,7 @@ export default function TechStack() {
           </div>
 
           <p className="text-xs sm:text-sm text-[#D4D4D8] leading-relaxed">
-            Building end-to-end applications with <strong className="text-[#FFFFFF] font-mono">JavaScript, HTML5, CSS3, React, Next.js, Node.js, Java 21, and Spring Boot 3</strong>—backed by <strong className="text-[#FFFFFF] font-mono">MySQL, PostgreSQL, Docker Compose, JUnit 5, Mockito, and k6 load testing</strong>.
+            Primarily focused on building secure, high-throughput backend systems and REST APIs with <strong className="text-[#FFFFFF] font-mono">Java 21, Spring Boot 3, Spring Security (JWT), Microservices, MySQL, PostgreSQL, Redis, Docker Compose, JUnit 5, Mockito &amp; k6</strong>—complemented by frontend delivery in <strong className="text-[#FFFFFF] font-mono">React, Next.js, Angular &amp; Node.js</strong>.
           </p>
 
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4 pt-1">

@@ -104,7 +104,7 @@ export default function App() {
         <div className="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-left space-y-1">
             <p className="font-bold text-[#FFFFFF] text-sm">Rohan Tidke</p>
-            <p className="text-[#A1A1AA] text-xs">Full Stack Developer | Java, Spring Boot, React &amp; Node.js</p>
+            <p className="text-[#A1A1AA] text-xs">Backend Developer | Software Developer | Java, Spring Boot &amp; Microservices</p>
           </div>
           <div className="flex items-center gap-4 text-xs">
             <a href="#home" className="hover:text-[#3B82F6] transition-colors">Back to Top ↑</a>
